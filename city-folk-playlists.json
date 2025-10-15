@@ -1,0 +1,809 @@
+{
+    "playlists": [
+        {
+            "id": "city-folk-buildings",
+            "name": "Building Themes",
+            "description": "Atmospheric music from the various buildings and facilities around your city—from the peaceful Museum to the bustling Town Hall.",
+            "icon": "Building",
+            "iconBg": "#7ec8e3",
+            "iconColor": "#1a5f7a",
+            "songs": [
+                {
+                    "title": "Drink Coffee",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Drink%20Coffee.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum Bugs - Fish",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum%20Bugs%20-%20Fish.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum Fossils",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum%20Fossils.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum Observatory",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum%20Observatory.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum Paintings",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum%20Paintings.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Museum Stargazing",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Museum%20Stargazing.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Pelly's Town Hall",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Pelly%27s%20Town%20Hall.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Phyllis's Town Hall",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Phyllis%27s%20Town%20Hall.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "The Roost",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/The%20Roost.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Town Gate",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/buildings/Town%20Gate.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-city",
+            "name": "City Music",
+            "description": "The bustling sounds of the city—day and night variations that capture the energy of urban life and shopping in the big city.",
+            "icon": "Building2",
+            "iconBg": "#9cb4d8",
+            "iconColor": "#2c4a6b",
+            "songs": [
+                {
+                    "title": "City Square (Early Morning)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Early%20Morning).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Late Night)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Late%20Night).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Midday)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Midday).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Nighttime)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Nighttime).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Rainy Early Morning)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Rainy%20Early%20Morning).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Rainy Late Night)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Rainy%20Late%20Night).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Rainy Midday)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Rainy%20Midday).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Rainy Nighttime)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Rainy%20Nighttime).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Snowy Early Morning)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Snowy%20Early%20Morning).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Snowy Late Night)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Snowy%20Late%20Night).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Snowy Midday)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Snowy%20Midday).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "City Square (Snowy Nighttime)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/city/City%20Square%20(Snowy%20Nighttime).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-events",
+            "name": "Special Events",
+            "description": "Festive music from holidays and special occasions throughout the year—from Birthday Events to Toy Day, capturing the joy of seasonal celebrations.",
+            "icon": "Calendar",
+            "iconBg": "#f4d47c",
+            "iconColor": "#8b6914",
+            "songs": [
+                {
+                    "title": "Birthday Event",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Birthday%20Event.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Festivale",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Festivale.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Fireworks Festival",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Fireworks%20Festival.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Halloween",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Halloween.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Happy New Year!",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Happy%20New%20Year!.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Harvest Festival",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Harvest%20Festival.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Countdown 1 Hour Left",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Countdown%201%20Hour%20Left.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Countdown 10 Minutes Left",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Countdown%2010%20Minutes%20Left.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Countdown 30 Minutes Left",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Countdown%2030%20Minutes%20Left.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Countdown 5 Minutes Left",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Countdown%205%20Minutes%20Left.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Day",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Day.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "New Year's Party",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/New%20Year%27s%20Party.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Toy Day",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/events/Toy%20Day.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-shops",
+            "name": "Shop Themes",
+            "description": "Cozy, nostalgic shop tunes from Animal Crossing: City Folk—gentle jingles and friendly chimes that make your day feel like a stroll through the city shops.",
+            "icon": "Store",
+            "iconBg": "#f4d47c",
+            "iconColor": "#8b6914",
+            "songs": [
+                {
+                    "title": "Able Sisters",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Able%20Sisters.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Auction House",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Auction%20House.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Crazy Redd's",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Crazy%20Redd%27s.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Gracie Grace",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Gracie%20Grace.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Happy Room Academy",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Happy%20Room%20Academy.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Katrina's Tent",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Katrina%27s%20Tent.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Nook'n Go",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Nook%27n%20Go.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Nook's Cranny",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Nook%27s%20Cranny.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Nookington",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Nookington.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Nookway",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Nookway.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Shampoodle",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Shampoodle.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Shop Closing",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/Shop%20Closing.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "The Marquee",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/shops/The%20Marquee.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-special",
+            "name": "Miscellaneous",
+            "description": "Unique tracks including special events, city-specific music, and various game elements that add character to your City Folk experience.",
+            "icon": "Star",
+            "iconBg": "#a8d5ba",
+            "iconColor": "#2d5f3f",
+            "songs": [
+                {
+                    "title": "Attic",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Attic.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Bee Chase",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Bee%20Chase.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Bee Sting",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Bee%20Sting.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Don Resetti",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Don%20Resetti.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Dr. Shrunk's Show",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Dr.%20Shrunk%27s%20Show.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Dr. Shrunk's Show Ending",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Dr.%20Shrunk%27s%20Show%20Ending.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Dr. Shrunk's Show Ending (First Time)",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Dr.%20Shrunk%27s%20Show%20Ending%20(First%20Time).mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Dr. Shrunk's Show Opening",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Dr.%20Shrunk%27s%20Show%20Opening.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "File Select",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/File%20Select.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "First Town Arrival",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/First%20Town%20Arrival.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Frillard's Show",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Frillard%27s%20Show.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Frillard's Show Ending",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Frillard%27s%20Show%20Ending.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Item Find",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Item%20Find.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Kapp'n's Bus",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Kapp%27n%27s%20Bus.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Looking for a house",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Looking%20for%20a%20house.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Meet Tom Nook",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Meet%20Tom%20Nook.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Mr. Resetti",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Mr.%20Resetti.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "My House",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/My%20House.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Reset Surveillance Center",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Reset%20Surveillance%20Center.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Scorpion Sting",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Scorpion%20Sting.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Title",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Title.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Town Arrival",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Town%20Arrival.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "Working for Tom Nook",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/Working%20for%20Tom%20Nook.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                },
+                {
+                    "title": "You're Done Working",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/libraries/special/You%27re%20Done%20Working.mp3",
+                    "subtitle": "Animal Crossing: City Folk"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-town-clear",
+            "name": "Town (Clear)",
+            "description": "Clear weather hourly music from Animal Crossing: City Folk",
+            "icon": "Sun",
+            "iconBg": "#f4d47c",
+            "iconColor": "#8b6914",
+            "songs": [
+                {
+                    "title": "12 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20AM.mp3"
+                },
+                {
+                    "title": "1 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20AM.mp3"
+                },
+                {
+                    "title": "2 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20AM.mp3"
+                },
+                {
+                    "title": "3 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20AM.mp3"
+                },
+                {
+                    "title": "4 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20AM.mp3"
+                },
+                {
+                    "title": "5 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20AM.mp3"
+                },
+                {
+                    "title": "6 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20AM.mp3"
+                },
+                {
+                    "title": "7 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20AM.mp3"
+                },
+                {
+                    "title": "8 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20AM.mp3"
+                },
+                {
+                    "title": "9 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20AM.mp3"
+                },
+                {
+                    "title": "10 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20AM.mp3"
+                },
+                {
+                    "title": "11 AM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20AM.mp3"
+                },
+                {
+                    "title": "12 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20PM.mp3"
+                },
+                {
+                    "title": "1 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20PM.mp3"
+                },
+                {
+                    "title": "2 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20PM.mp3"
+                },
+                {
+                    "title": "3 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20PM.mp3"
+                },
+                {
+                    "title": "4 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20PM.mp3"
+                },
+                {
+                    "title": "5 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20PM.mp3"
+                },
+                {
+                    "title": "6 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20PM.mp3"
+                },
+                {
+                    "title": "7 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20PM.mp3"
+                },
+                {
+                    "title": "8 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20PM.mp3"
+                },
+                {
+                    "title": "9 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20PM.mp3"
+                },
+                {
+                    "title": "10 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20PM.mp3"
+                },
+                {
+                    "title": "11 PM",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20PM.mp3"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-town-rainy",
+            "name": "Town (Rainy)",
+            "description": "Rainy weather hourly music from Animal Crossing: City Folk",
+            "icon": "CloudRain",
+            "iconBg": "#7ec8e3",
+            "iconColor": "#1a5f7a",
+            "songs": [
+                {
+                    "title": "12 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "1 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "2 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "3 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "4 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "5 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "6 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "7 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "8 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "9 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "10 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "11 AM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20AM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "12 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "1 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "2 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "3 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "4 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "5 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "6 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "7 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "8 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "9 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "10 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20PM%20-%20Rainy.mp3"
+                },
+                {
+                    "title": "11 PM - Rainy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20PM%20-%20Rainy.mp3"
+                }
+            ]
+        },
+        {
+            "id": "city-folk-town-snowy",
+            "name": "Town (Snowy)",
+            "description": "Snowy weather hourly music from Animal Crossing: City Folk",
+            "icon": "Snowflake",
+            "iconBg": "#e8f4fd",
+            "iconColor": "#2c4a6b",
+            "songs": [
+                {
+                    "title": "12 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "1 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "2 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "3 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "4 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "5 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "6 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "7 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "8 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "9 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "10 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "11 AM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20AM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "12 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/12%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "1 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/1%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "2 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/2%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "3 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/3%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "4 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/4%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "5 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/5%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "6 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/6%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "7 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/7%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "8 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/8%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "9 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/9%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "10 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/10%20PM%20-%20Snowy.mp3"
+                },
+                {
+                    "title": "11 PM - Snowy",
+                    "subtitle": "Animal Crossing: City Folk",
+                    "audioUrl": "https://cdn.jsdelivr.net/gh/mynookphone-admin/ac-city-folk-music@main/time-based-songs/11%20PM%20-%20Snowy.mp3"
+                }
+            ]
+        }
+    ]
+}
